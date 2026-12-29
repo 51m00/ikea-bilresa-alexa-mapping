@@ -20,4 +20,4 @@ IKEA の説明書に従い Matter でペアリングします。グループを�
 
 リモコン1台・Alexa 設定1件のみでの結果です。設置環境、再ペアリング、ファームウェア、アプリのバージョン（未記録）により順番が異なる可能性があります。ご自身の環境で確認してください。IKEA・Amazon 非公式の独立プロジェクトです。差異は Issues へ。ペアリングコード、シリアル番号、個人情報の投稿は避けてください。
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
