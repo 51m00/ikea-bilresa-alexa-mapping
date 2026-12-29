@@ -20,4 +20,4 @@ Bestätigtes Beispiel in der italienischen Alexa-App: 3. Fernbedienung → „Pu
 
 Nur ein Exemplar und eine Alexa-Konfiguration wurden getestet. Reihenfolge kann je nach Installation, erneuter Kopplung, Firmware oder App-Version (nicht erfasst) abweichen. Überprüfe deine eigene Zuordnung. Unabhängiges Projekt, nicht mit IKEA oder Amazon verbunden. Melde Abweichungen in den Issues ohne Kopplungscodes, Seriennummern oder persönliche Daten.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
