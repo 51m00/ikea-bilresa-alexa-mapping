@@ -20,4 +20,4 @@ Potwierdzony przykład z włoskiej aplikacji: 3. pilot → „Pulsante Sinistra�
 
 Test dotyczy jednego pilota i jednej konfiguracji Alexa. Kolejność może się różnić zależnie od instalacji, ponownego parowania, firmware'u lub wersji aplikacji (nie zanotowano). Sprawdź własne mapowanie. Niezależny projekt, niepowiązany z IKEA ani Amazonem. Zgłaszaj różnice w issues bez kodów parowania, numerów seryjnych i danych osobowych.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
