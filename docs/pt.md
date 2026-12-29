@@ -20,4 +20,4 @@ Exemplo confirmado na interface italiana: 3º controle → «Pulsante Sinistra»
 
 Foi testado apenas um controle e uma configuração Alexa. A ordem pode variar com a instalação, novo emparelhamento, firmware ou versão do aplicativo (não registrados). Valide seu próprio mapeamento. Projeto independente, sem vínculo com IKEA ou Amazon. Informe divergências nas issues sem códigos de emparelhamento, números de série ou dados pessoais.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
