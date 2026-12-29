@@ -20,4 +20,4 @@ Bekräftat exempel i den italienska Alexa-appen: 3:e fjärrkontrollen → ”Pul
 
 Endast en fjärrkontroll och en Alexa-konfiguration testades. Ordningen kan variera beroende på installation, ny parkoppling, firmware eller appversion (ej noterade). Verifiera din egen mappning. Oberoende projekt utan koppling till IKEA eller Amazon. Rapportera skillnader i issues utan parkopplingskoder, serienummer eller personuppgifter.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
