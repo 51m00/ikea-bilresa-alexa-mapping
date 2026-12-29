@@ -20,4 +20,4 @@ Esempio verificato: 3º controllo remoto → Pulsante Sinistra → Pressione sin
 
 Un solo esemplare e una configurazione Alexa: l'ordine potrebbe cambiare con installazioni, nuove associazioni, firmware e versioni dell'app (non annotati). Verifica la tua mappa prima di usarla. Progetto indipendente, non ufficiale IKEA o Amazon. Segnala eventuali differenze nelle issue senza codici di associazione, numeri di serie o dati personali.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
