@@ -20,4 +20,4 @@ Ejemplo confirmado en Alexa en italiano: 3.er mando → «Pulsante Sinistra» (b
 
 Se probó un solo mando y una configuración de Alexa. El orden puede variar según la instalación, una nueva vinculación, el firmware o la versión de la app (no registrados). Comprueba tu propio mapeo. Proyecto independiente, no afiliado a IKEA ni Amazon. Comunica diferencias mediante issues sin códigos de vinculación, números de serie ni datos personales.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
