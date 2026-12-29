@@ -20,4 +20,4 @@
 
 这是单台遥控器和单个 Alexa 配置的实测结果。安装环境、重新配对、固件或应用版本（未记录）可能导致顺序不同。请自行验证映射。本项目独立于 IKEA 和 Amazon，并非官方文档。欢迎通过 Issues 报告差异，请勿发布配对代码、序列号或个人信息。
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
