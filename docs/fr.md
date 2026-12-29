@@ -20,4 +20,4 @@ Exemple confirmé dans Alexa en italien : 3e télécommande → « Pulsante Sini
 
 Un seul exemplaire et une seule configuration Alexa ont été testés. L'ordre peut varier selon l'installation, la réassociation, le micrologiciel ou la version de l'application (non relevés). Vérifiez votre propre correspondance. Projet indépendant, non affilié à IKEA ou Amazon. Signalez les différences dans les issues, sans codes d'association, numéros de série ni données personnelles.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
