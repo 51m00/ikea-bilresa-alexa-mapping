@@ -20,4 +20,4 @@ Bevestigd voorbeeld in de Italiaanse Alexa-app: 3e afstandsbediening → ‘Puls
 
 Slechts één afstandsbediening en Alexa-configuratie zijn getest. De volgorde kan verschillen per installatie, herkoppeling, firmware of appversie (niet vastgelegd). Controleer je eigen indeling. Onafhankelijk project, niet verbonden aan IKEA of Amazon. Meld afwijkingen via issues zonder koppelcodes, serienummers of persoonsgegevens.
 
-[GitHub Issues](../../issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
+[GitHub Issues](https://github.com/51m00/ikea-bilresa-alexa-mapping/issues) · [IKEA manual](https://www.ikea.com/it/it/manuals/bilresa-telecomando-bianco-smart-rotella-di-scorrimento__AA-2668729-2-2.pdf) · [Amazon Alexa routines](https://digprjsurvey.amazon.com/csad/help/node/G2PYLKJN3XVZ55EQ)
